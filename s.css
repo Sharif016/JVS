@@ -1,0 +1,17 @@
+#button{
+    height: 60px;
+    width: 400px;
+    background-color: blue;
+    text-align: center;
+}
+#input{
+    height: 60px;
+    width: 400px;
+
+}
+div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
